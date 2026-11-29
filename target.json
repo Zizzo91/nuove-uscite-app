@@ -1,112 +1,130 @@
 {
-  "date": "28/11/2026, 18:14:02",
+  "date": "29/11/2026, 18:14:16",
   "data": [
     {
-      "title": "Svergognata",
+      "title": "Percy Jackson e gli Dei dell'Olimpo",
       "type": "tv",
-      "platform": "Amazon Prime Video",
+      "platform": "Disney+",
       "target": "Gen Z",
       "rank": 1,
-      "description": "Questa docuserie segue la vita di Rita De Crescenzo, una popolare tiktoker napoletana, rendendola estremamente rilevante e virale tra la Gen Z che segue le celebrità dei social media.",
-      "posterUrl": ""
+      "description": "La terza stagione di questa serie fantasy, basata sui popolari libri di Rick Riordan, è molto attesa dalla Gen Z, che apprezza le storie epiche e i personaggi con cui identificarsi. La sua presentazione a Lucca Comics ha generato grande entusiasmo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5F8jCK2bFI6VBhDVxJ83gAZcGV2.jpg"
     },
     {
-      "title": "Love Me Love Me",
+      "title": "The Body",
       "type": "tv",
-      "platform": "Amazon Prime Video",
+      "platform": "Netflix",
       "target": "Gen Z",
       "rank": 2,
-      "description": "Un nuovo teen drama del 2026, con colori saturi, colonne sonore curate e personaggi imperfetti, che parla un linguaggio molto vicino alla Gen Z, affrontando temi di crescita e amicizia.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/pPdoG5kNcQmsIne4Hq8SoLunpJX.jpg"
+      "description": "Questa nuova serie mystery/horror, che vede un gruppo di ragazze di una scuola cattolica avere visioni profetiche, ha un forte appeal per la Gen Z grazie alla sua trama intrigante e ai toni inquietanti, perfetti per le discussioni sui social media.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9oexlNHpUaJIaXhwKKsxkcbytPF.jpg"
     },
     {
-      "title": "The End of the F***ing World",
+      "title": "The Altruists",
       "type": "tv",
       "platform": "Netflix",
       "target": "Gen Z",
       "rank": 3,
-      "description": "Questa dark comedy teen è amatissima dalla Gen Z per il suo modo diretto di affrontare temi come ansia, rabbia e relazioni tossiche, diventando un cult per la generazione.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/2z4fAyVlSyOy14wkMZu8Y9KW8JX.jpg"
+      "description": "La miniserie che racconta la storia di Sam Bankman-Fried e Caroline Ellison, soprannominati i 'Bonnie e Clyde della Gen Z' per una frode finanziaria, è estremamente rilevante per questa generazione, che è attenta alle vicende legate al mondo delle criptovalute e alle storie di ambizione e caduta.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hiX70sXdvEPVE11QqmLuaX16gdh.jpg"
     },
     {
-      "title": "Talamasca: The Secret Order",
-      "type": "tv",
-      "platform": "Netflix",
+      "title": "Backrooms",
+      "type": "movie",
+      "platform": "Cinema",
       "target": "Gen Z",
       "rank": 4,
-      "description": "Con le sue atmosfere da 'dark academia segreta' e un cast giovane e internazionale, questa serie è stata descritta come perfetta per creare 'stan account su TikTok', indicando una forte risonanza con la Gen Z.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/rQG9lZxJSvIT3geYkHvko6sMnh8.jpg"
+      "description": "Nato come fenomeno virale su internet, questo film horror ha riportato la Gen Z in massa al cinema, dimostrando come questa generazione cerchi esperienze 'forti' e storie che parlino il loro linguaggio, spesso influenzato dalla cultura online.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/MIINS3Q31PEYGM7d3mwJE5mV4L.jpg"
     },
     {
-      "title": "Euphoria",
-      "type": "tv",
-      "platform": "Sky",
+      "title": "Obsession",
+      "type": "movie",
+      "platform": "Cinema",
       "target": "Gen Z",
       "rank": 5,
-      "description": "Nonostante non sia una novità del mese, Euphoria rimane una delle serie più rappresentative e amate dalla Gen Z, citata frequentemente nei commenti social per la sua cruda esplorazione di temi adolescenziali.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg"
+      "description": "Simile a 'Backrooms', questo film horror ha catturato l'attenzione della Gen Z, che è particolarmente attratta dal genere e dalle produzioni che emergono da contesti virali o che presentano un approccio fresco e diretto.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kwprCwsIV4LvAqJC1dmiTAdZDJ1.jpg"
     },
     {
-      "title": "Gen V",
-      "type": "tv",
-      "platform": "Amazon Prime Video",
+      "title": "Steps",
+      "type": "movie",
+      "platform": "Netflix",
       "target": "Gen Z",
       "rank": 6,
-      "description": "Lo spin-off di 'The Boys' è apprezzato dalla Gen Z per la sua autenticità e irriverenza, capovolgendo il ruolo del supereroe in modo esplicito e 'sboccato'.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/4nHggEdMaqTrYiVmqorFxD9A2i4.jpg"
+      "description": "Questa commedia animata fantasy che riscrive la fiaba di Cenerentola dal punto di vista delle sorellastre offre una prospettiva originale e un'estetica accattivante, elementi che la rendono popolare tra la Gen Z.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/gXEMhP3LSrVNQ7iV6SPV4sqHKjU.jpg"
     },
     {
-      "title": "Stranger Things",
-      "type": "tv",
-      "platform": "Netflix",
+      "title": "It Ends",
+      "type": "movie",
+      "platform": "Cinema",
       "target": "Gen Z",
       "rank": 7,
-      "description": "Questa serie continua a essere un fenomeno globale e un punto di riferimento per la Gen Z, che ne apprezza le avventure sovrannaturali e i personaggi iconici.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
+      "description": "Un altro film horror diretto da giovani registi, 'It Ends' affronta temi esistenziali in un contesto di suspense, risuonando con la Gen Z che cerca nel cinema non solo intrattenimento ma anche riflessione su ansie contemporanee.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg"
     },
     {
-      "title": "One Piece",
+      "title": "Warrior Kid",
+      "type": "movie",
+      "platform": "Apple TV+",
+      "target": "Gen Z",
+      "rank": 8,
+      "description": "Con Chris Pratt, questo film racconta la storia di un adolescente bullizzato che trova ispirazione nello zio ex Navy SEAL. Temi di resilienza e autostima lo rendono un titolo motivazionale e apprezzato dai più giovani.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/naeCYQHH3CJ6uj47EYd9jHNtxIe.jpg"
+    },
+    {
+      "title": "Fool Night",
       "type": "tv",
       "platform": "Netflix",
       "target": "Gen Z",
-      "rank": 8,
-      "description": "L'adattamento live-action del celebre manga ha conquistato rapidamente la Gen Z, che segue con entusiasmo le avventure dei pirati di Cappello di Paglia.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg"
-    },
-    {
-      "title": "Campus Drivers",
-      "type": "tv",
-      "platform": "Amazon Prime Video",
-      "target": "Gen Z",
       "rank": 9,
-      "description": "Questa serie young adult, ambientata in un'università, esplora le dinamiche di amicizia e amore tra giovani, risuonando con le esperienze e gli interessi della Gen Z.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6VyMtqsIQ23AfYM11KZxRVDyGkH.jpg"
+      "description": "Frutto della prima collaborazione tra gli studi SUNRISE e SHAFT, questa serie anime è un evento per la vasta comunità di fan dell'animazione giapponese all'interno della Gen Z.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg"
     },
     {
-      "title": "Come uccidono le brave ragazze",
+      "title": "Bass X Machina",
       "type": "tv",
       "platform": "Netflix",
       "target": "Gen Z",
       "rank": 10,
-      "description": "Un mystery young adult che, con la sua protagonista aspirante detective, cattura l'attenzione della Gen Z, appassionata di storie gialle e personaggi brillanti.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/5c4Wj9czmM0T1zZC5jQmXJwm1dG.jpg"
+      "description": "Questa serie animata ambientata in un West steampunk offre un concept visivamente distintivo e una trama d'azione che attira la Gen Z in cerca di contenuti originali e stilisticamente unici.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg"
     },
     {
-      "title": "Scrubs",
+      "title": "Black Doves",
       "type": "tv",
-      "platform": "Disney+",
+      "platform": "Netflix",
       "target": "Millennials",
       "rank": 1,
-      "description": "Il ritorno di questa amata comedy ospedaliera genera un forte senso di nostalgia tra i Millennials, che l'hanno seguita durante la loro giovinezza e ne apprezzano il 'ritorno più pop'.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/TTMDjYRpq5ZBbBLDNVPscvqel3.jpg"
+      "description": "La seconda stagione di questo spy thriller con Keira Knightley è molto seguita dai Millennials, che apprezzano le trame complesse, i personaggi ben sviluppati e le atmosfere di spionaggio internazionale.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg"
     },
     {
-      "title": "Il Signore Degli Anelli: Gli Anelli Del Potere",
+      "title": "L'imperatrice",
+      "type": "tv",
+      "platform": "Netflix",
+      "target": "Millennials",
+      "rank": 2,
+      "description": "Il ritorno con la terza stagione di questa serie storica continua ad affascinare i Millennials, attratti dalle vicende di corte, dai drammi in costume e dalle narrazioni che esplorano figure storiche complesse.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fmHnoe3eKjfikufa1jxLPmiKZCb.jpg"
+    },
+    {
+      "title": "ChiaroScuro",
+      "type": "tv",
+      "platform": "Netflix",
+      "target": "Millennials",
+      "rank": 3,
+      "description": "Questa nuova serie crime italiana, ambientata nel mondo dell'arte, ha rapidamente scalato le classifiche di Netflix in Italia, generando discussioni tra i Millennials per la sua originalità e il cast.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg"
+    },
+    {
+      "title": "Il Signore degli Anelli: Gli Anelli del Potere",
       "type": "tv",
       "platform": "Amazon Prime Video",
       "target": "Millennials",
-      "rank": 2,
-      "description": "La terza stagione di questa epica serie riporta i Millennials nella Terra di Mezzo, un universo fantasy che ha segnato la loro generazione attraverso i libri e i film originali.",
+      "rank": 4,
+      "description": "La terza stagione di questa epica serie fantasy, ambientata nell'universo di Tolkien, è un punto di riferimento per i Millennials, molti dei quali sono cresciuti con i libri e i film originali e apprezzano la grandiosità della produzione.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/oA9c49FoSJDTGKBfngC6L8XnmU9.jpg"
     },
     {
@@ -114,8 +132,8 @@
       "type": "tv",
       "platform": "Amazon Prime Video",
       "target": "Millennials",
-      "rank": 3,
-      "description": "Questa nuova serie sci-fi attira i Millennials che sono cresciuti con il film originale, offrendo un'espansione di un universo che ha definito il genere cyberpunk.",
+      "rank": 5,
+      "description": "La miniserie che espande l'iconico universo di Blade Runner è un must per i Millennials appassionati di fantascienza, che ne apprezzano l'estetica cyberpunk e la continuazione di una saga cult.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg"
     },
     {
@@ -123,63 +141,45 @@
       "type": "tv",
       "platform": "Sky",
       "target": "Millennials",
-      "rank": 4,
-      "description": "Il ritorno di questa serie drammatica in costume, ambientata nell'America del XIX secolo, è molto discussa tra i Millennials che apprezzano le produzioni storiche e le trame complesse.",
+      "rank": 6,
+      "description": "La quarta stagione di questo period drama, che esplora le dinamiche dell'alta società americana del XIX secolo, è molto apprezzata dai Millennials che amano le serie storiche con intrighi e personaggi complessi.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg"
     },
     {
-      "title": "Black Doves",
+      "title": "12 12 12",
       "type": "tv",
-      "platform": "Netflix",
-      "target": "Millennials",
-      "rank": 5,
-      "description": "Questo nuovo thriller/drama è tra le uscite più attese di novembre, generando discussioni tra i Millennials che cercano storie avvincenti e produzioni internazionali di qualità.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg"
-    },
-    {
-      "title": "ChiaroScuro",
-      "type": "tv",
-      "platform": "Netflix",
-      "target": "Millennials",
-      "rank": 6,
-      "description": "Una delle novità italiane di Netflix per novembre, questa serie è destinata a essere un argomento di conversazione tra i Millennials che seguono le produzioni originali e i drammi contemporanei.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg"
-    },
-    {
-      "title": "War - Il divorzio del secolo",
-      "type": "tv",
-      "platform": "Sky",
+      "platform": "Apple TV+",
       "target": "Millennials",
       "rank": 7,
-      "description": "Questo nuovo legal drama, che esplora il divorzio di una coppia di potere, attira i Millennials interessati a trame mature e complesse, spesso discusse sui social media.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/AtCR5LMuvwepTi1kipKq878Rbuq.jpg"
+      "description": "Questo thriller con Anthony Mackie e Jamie Dornan, che segue un complesso colpo a un caveau bancario, attira i Millennials con la sua suspense e la presenza di attori noti.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/w5u1PqBYfDyfrlkxADTA38jYG3I.jpg"
     },
     {
-      "title": "Radici",
-      "type": "tv",
-      "platform": "Sky",
-      "target": "Millennials",
-      "rank": 8,
-      "description": "La docuserie su Daniele De Rossi, ex calciatore iconico, è un must per i Millennials appassionati di sport e storie di vita italiane, generando interesse e discussioni.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/oOsTnlGwQPByk3AMgBrMuQTvnmt.jpg"
-    },
-    {
-      "title": "Emily in Paris",
-      "type": "tv",
-      "platform": "Netflix",
-      "target": "Millennials",
-      "rank": 9,
-      "description": "Con la sua sesta stagione in arrivo, questa commedia romantica continua a essere un argomento popolare tra i Millennials, che ne apprezzano lo stile di vita aspirazionale e le dinamiche relazionali.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg"
-    },
-    {
-      "title": "Quasimodo, l'anima di Parigi",
+      "title": "Possible Love",
       "type": "movie",
       "platform": "Netflix",
       "target": "Millennials",
+      "rank": 8,
+      "description": "Il dramma del regista Lee Chang-dong, acclamato dalla critica e vincitore di premi, offre ai Millennials un'esperienza cinematografica più autoriale e riflessiva, apprezzata per la sua profondità narrativa.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uPOpXBUMtMslIBAxldQwJwBQkad.jpg"
+    },
+    {
+      "title": "The Traitors Italia",
+      "type": "tv",
+      "platform": "Amazon Prime Video",
+      "target": "Millennials",
+      "rank": 9,
+      "description": "La seconda stagione di questo reality show italiano, basato su intrighi psicologici e colpi di scena, genera un'ampia discussione sui social media tra i Millennials, che ne seguono le dinamiche e i personaggi.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/gkyrD1MGAtPOfAmkU3PRDDhC6gX.jpg"
+    },
+    {
+      "title": "Scrubs",
+      "type": "tv",
+      "platform": "Disney+",
+      "target": "Millennials",
       "rank": 10,
-      "description": "Questo nuovo film con Vincent Cassel offre una rivisitazione di un classico letterario, attraendo i Millennials che cercano produzioni cinematografiche con attori di rilievo e storie profonde.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ba1Gyh9ZnkSCoLMAFfpMonnsYbN.jpg"
+      "description": "Il ritorno di 'Scrubs' con la sua seconda stagione di revival è un forte richiamo nostalgico per i Millennials, che hanno amato la serie originale e ne apprezzano l'umorismo agrodolce e i personaggi iconici.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/TTMDjYRpq5ZBbBLDNVPscvqel3.jpg"
     }
   ]
 }
