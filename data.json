@@ -1,40 +1,13 @@
 {
-  "date": "29/11/2026, 14:55:28",
+  "date": "30/11/2026, 17:28:25",
   "data": [
-    {
-      "title": "Biao Ren S1-2",
-      "type": "tv",
-      "platform": "Amazon Prime Video",
-      "releaseDate": "2026-11-01",
-      "displayDate": "1 Novembre 2026",
-      "description": "Stagioni 1 e 2 della serie.",
-      "posterUrl": ""
-    },
-    {
-      "title": "Carabinieri S2, Squadra mobile S1, R.I.S. – Delitti imperfetti S3, E.R. – Medici in prima linea S4",
-      "type": "tv",
-      "platform": "Amazon Prime Video",
-      "releaseDate": "2026-11-01",
-      "displayDate": "1 Novembre 2026",
-      "description": "Varie stagioni di serie italiane e internazionali.",
-      "posterUrl": ""
-    },
-    {
-      "title": "Rivals S2",
-      "type": "tv",
-      "platform": "Disney+",
-      "releaseDate": "2026-11-01",
-      "displayDate": "1 Novembre 2026",
-      "description": "Seconda stagione della serie sulla battaglia per i diritti televisivi.",
-      "posterUrl": ""
-    },
     {
       "title": "The Gilded Age S4",
       "type": "tv",
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-02",
       "displayDate": "2 Novembre 2026",
-      "description": "Quarta stagione del period drama sulla vecchia aristocrazia contro i nuovi ricchi nella New York di fine Ottocento.",
+      "description": "Quarta stagione del period drama ambientato nella New York di fine Ottocento.",
       "posterUrl": ""
     },
     {
@@ -43,7 +16,7 @@
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-11-03",
       "displayDate": "3 Novembre 2026",
-      "description": "Secondo episodio del podcast con Corrado Guzzanti come ospite.",
+      "description": "Seconda puntata del podcast con Corrado Guzzanti come ospite.",
       "posterUrl": ""
     },
     {
@@ -70,7 +43,7 @@
       "platform": "Disney+",
       "releaseDate": "2026-11-04",
       "displayDate": "4 Novembre 2026",
-      "description": "Seconda stagione della legal comedy di Ryan Murphy.",
+      "description": "Nuova stagione della legal comedy con le avvocate dello studio Grant, Ronson & Greene.",
       "posterUrl": ""
     },
     {
@@ -79,35 +52,35 @@
       "platform": "Disney+",
       "releaseDate": "2026-11-04",
       "displayDate": "4 Novembre 2026",
-      "description": "K-drama su un'imperatrice che affronta il tradimento e cerca un nuovo futuro.",
+      "description": "Atteso K-drama che racconta una storia di intrighi e riscatto personale.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/fmHnoe3eKjfikufa1jxLPmiKZCb.jpg"
     },
     {
-      "title": "Black Doves S2",
+      "title": "Un VIP in Convento",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-11-04",
+      "displayDate": "4 Novembre 2026",
+      "description": "La famosa agente immobiliare Mariana D'Amico vive un'esperienza spirituale in un monastero.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Black Doves (stagione 2)",
       "type": "tv",
       "platform": "Netflix",
       "releaseDate": "2026-11-05",
       "displayDate": "5 Novembre 2026",
-      "description": "Seconda stagione del thriller di spionaggio.",
+      "description": "Torna la serie britannica con Keira Knightley e Ben Whishaw, tra intrighi politici e missioni pericolose.",
       "posterUrl": ""
     },
     {
-      "title": "Hope",
-      "type": "movie",
-      "platform": "Cinema in Italia",
+      "title": "Le indagini di Roy Grace 6",
+      "type": "tv",
+      "platform": "Discovery+",
       "releaseDate": "2026-11-05",
       "displayDate": "5 Novembre 2026",
-      "description": "Film sudcoreano su una minaccia extraterrestre in un villaggio di pescatori.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fbFxZSSw2kQoAkyXosVoOyBX0Z4.jpg"
-    },
-    {
-      "title": "Un'altra me",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-05",
-      "displayDate": "5 Novembre 2026",
-      "description": "Film.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fuB1Lf593mGjMo43TQpMWFEPsM4.jpg"
+      "description": "Sesta stagione inedita della serie con nuove vicende e delitti.",
+      "posterUrl": ""
     },
     {
       "title": "Possible Love",
@@ -115,7 +88,7 @@
       "platform": "Netflix",
       "releaseDate": "2026-11-06",
       "displayDate": "6 Novembre 2026",
-      "description": "Un film su una coppia che partecipa a un documentario, portando a desideri e tensioni nascoste.",
+      "description": "Un film del regista sudcoreano Lee Chang-dong che racconta l'incontro tra due coppie sposate.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/uPOpXBUMtMslIBAxldQwJwBQkad.jpg"
     },
     {
@@ -124,7 +97,7 @@
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-11-06",
       "displayDate": "6 Novembre 2026",
-      "description": "Seconda stagione del reality show italiano condotto da Alessia Marcuzzi.",
+      "description": "Torna lo show Prime Original italiano con Alessia Marcuzzi.",
       "posterUrl": ""
     },
     {
@@ -137,31 +110,13 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/6VyMtqsIQ23AfYM11KZxRVDyGkH.jpg"
     },
     {
-      "title": "A Merry Marvel Christmas Carol",
-      "type": "movie",
-      "platform": "Disney+",
-      "releaseDate": "2026-11-07",
-      "displayDate": "7 Novembre 2026",
-      "description": "Speciale natalizio Marvel.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/sHnl3jJk13Q2PnpXEW9cC7qnbOh.jpg"
-    },
-    {
       "title": "Capitaine Marleau S4",
       "type": "tv",
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-07",
       "displayDate": "7 Novembre 2026",
-      "description": "Nuovi episodi della quarta stagione della serie crime francese.",
+      "description": "Nuovi episodi della quarta stagione della serie gialla.",
       "posterUrl": ""
-    },
-    {
-      "title": "Il Signore degli Anelli: Gli Anelli del Potere S3",
-      "type": "tv",
-      "platform": "Amazon Prime Video",
-      "releaseDate": "2026-11-10",
-      "displayDate": "10 Novembre 2026",
-      "description": "Terza stagione della serie fantasy ambientata nella Terra di Mezzo.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/oA9c49FoSJDTGKBfngC6L8XnmU9.jpg"
     },
     {
       "title": "Babylon Berlin S5",
@@ -169,7 +124,16 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-10",
       "displayDate": "10 Novembre 2026",
-      "description": "Quinta e ultima stagione del drama storico-crime tedesco.",
+      "description": "Quinta e ultima stagione dell'epica saga tedesca.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Rivals stagione 2, parte 2",
+      "type": "tv",
+      "platform": "Disney+",
+      "releaseDate": "2026-11-11",
+      "displayDate": "11 Novembre 2026",
+      "description": "Continuano i nuovi episodi della seconda stagione.",
       "posterUrl": ""
     },
     {
@@ -178,53 +142,17 @@
       "platform": "Netflix",
       "releaseDate": "2026-11-12",
       "displayDate": "12 Novembre 2026",
-      "description": "Terza stagione del dramma storico sull'imperatrice Elisabetta d'Austria.",
+      "description": "Terza stagione della serie.",
       "posterUrl": ""
     },
     {
-      "title": "Ballerina",
-      "type": "movie",
-      "platform": "Netflix",
-      "releaseDate": "2026-11-12",
-      "displayDate": "12 Novembre 2026",
-      "description": "Film spin-off della saga di John Wick, con Ana de Armas.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fgzv2GA50AcvajcrIsShEOJ8G5v.jpg"
-    },
-    {
-      "title": "La vita segreta delle mogli mormoni: Orange County S2",
+      "title": "La vita segreta delle mogli mormoni: Orange County stagione 2",
       "type": "tv",
       "platform": "Disney+",
       "releaseDate": "2026-11-12",
       "displayDate": "12 Novembre 2026",
-      "description": "Seconda stagione della serie reality.",
+      "description": "Seconda stagione della serie.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg"
-    },
-    {
-      "title": "La Gradiva",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-12",
-      "displayDate": "12 Novembre 2026",
-      "description": "Film francese su adolescenti a Pompei che provano vertigini.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg"
-    },
-    {
-      "title": "L'essere amato",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-12",
-      "displayDate": "12 Novembre 2026",
-      "description": "Dramma spagnolo su un regista che cerca di ricucire i rapporti familiari attraverso un film con la figlia.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/aV3dZ2xlUoGHT0N6a47ZZOACZmv.jpg"
-    },
-    {
-      "title": "Un cucciolo per Natale",
-      "type": "movie",
-      "platform": "Netflix",
-      "releaseDate": "2026-11-13",
-      "displayDate": "13 Novembre 2026",
-      "description": "Un'ex star del country indaga sulla scomparsa di sua nipote.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/zKJmIJWxxFLKtfylpCYFfeVJ8xZ.jpg"
     },
     {
       "title": "The Sicilian Dream – Sogno siciliano",
@@ -232,7 +160,7 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-14",
       "displayDate": "14 Novembre 2026",
-      "description": "Film.",
+      "description": "Un nuovo film.",
       "posterUrl": ""
     },
     {
@@ -241,7 +169,7 @@
       "platform": "Disney+",
       "releaseDate": "2026-11-16",
       "displayDate": "16 Novembre 2026",
-      "description": "Episodio speciale di Bluey.",
+      "description": "Un nuovo film.",
       "posterUrl": ""
     },
     {
@@ -254,12 +182,21 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/dMaxXSH6FIlBloyCLjDjhtdMQbE.jpg"
     },
     {
-      "title": "Scrubs S2",
+      "title": "Scrubs stagione 2",
       "type": "tv",
       "platform": "Disney+",
       "releaseDate": "2026-11-18",
       "displayDate": "18 Novembre 2026",
-      "description": "Seconda stagione della serie comedy medica.",
+      "description": "Il personale del Sacro Cuore torna con una nuova stagione.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Tracker stagione 4",
+      "type": "tv",
+      "platform": "Disney+",
+      "releaseDate": "2026-11-18",
+      "displayDate": "18 Novembre 2026",
+      "description": "Quarta stagione della serie.",
       "posterUrl": ""
     },
     {
@@ -277,26 +214,8 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-19",
       "displayDate": "19 Novembre 2026",
-      "description": "Film.",
+      "description": "Un nuovo film.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qvxykSWxdbjjpSweWaiIdGFXldx.jpg"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-19",
-      "displayDate": "19 Novembre 2026",
-      "description": "Film di Martin McDonagh, con Sam Rockwell e John Malkovich.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg"
-    },
-    {
-      "title": "Steps",
-      "type": "movie",
-      "platform": "Netflix",
-      "releaseDate": "2026-11-20",
-      "displayDate": "20 Novembre 2026",
-      "description": "Film d'animazione.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/gXEMhP3LSrVNQ7iV6SPV4sqHKjU.jpg"
     },
     {
       "title": "Perfetti Bugiardi",
@@ -308,31 +227,22 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/c4rcQ3ODNYO765NZTW2dHnxxTK2.jpg"
     },
     {
-      "title": "Percy Jackson e gli Dei dell'Olimpo S3",
+      "title": "Percy Jackson e gli Dei dell'Olimpo stagione 3",
       "type": "tv",
       "platform": "Disney+",
       "releaseDate": "2026-11-20",
       "displayDate": "20 Novembre 2026",
-      "description": "Terza stagione che adatta 'La maledizione del Titano', con Percy in missione per salvare Annabeth.",
+      "description": "I primi due episodi della terza stagione, trasposizione de 'La maledizione del Titano'.",
       "posterUrl": ""
     },
     {
-      "title": "Nord Sud Ovest Est – La leggendaria storia degli 883 S2 (finale)",
-      "type": "tv",
+      "title": "Lucio Fontana – The Final Cut",
+      "type": "movie",
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-20",
       "displayDate": "20 Novembre 2026",
-      "description": "Finale della seconda stagione della serie Sky Original su Max Pezzali e Mauro Repetto.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/pkkbp6idHq6CQ2DWl99OkN61fR0.jpg"
-    },
-    {
-      "title": "Fargo S5",
-      "type": "tv",
-      "platform": "Netflix",
-      "releaseDate": "2026-11-22",
-      "displayDate": "22 Novembre 2026",
-      "description": "Quinta stagione dell'acclamata serie antologica crime.",
-      "posterUrl": ""
+      "description": "Un nuovo film.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zPRf1gdaw1YWDSsA0vQDY6miUC8.jpg"
     },
     {
       "title": "Piedone – Uno sbirro a Napoli S2",
@@ -340,7 +250,7 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-23",
       "displayDate": "23 Novembre 2026",
-      "description": "Seconda stagione della serie Sky Original italiana che riporta in vita il personaggio dell'ispettore Piedone.",
+      "description": "Seconda stagione della serie Sky Original italiana.",
       "posterUrl": ""
     },
     {
@@ -349,8 +259,8 @@
       "platform": "Netflix",
       "releaseDate": "2026-11-25",
       "displayDate": "25 Novembre 2026",
-      "description": "La vera storia di campioni di football universitario americano che si arruolarono nei Marine dopo Pearl Harbor.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg"
+      "description": "La storia vera dei campioni di football universitario americano che si arruolarono nei Marine dopo Pearl Harbor.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg"
     },
     {
       "title": "Blade Runner 2099",
@@ -358,43 +268,43 @@
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-11-25",
       "displayDate": "25 Novembre 2026",
-      "description": "Serie ambientata nell'universo di Blade Runner, con Michelle Yeoh.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg"
+      "description": "Serie ambientata nell'universo creato da Ridley Scott.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ncM5HgnuYiTxhmJDpL4rgNECjjr.jpg"
     },
     {
-      "title": "È andata così",
+      "title": "La maledizione dei Tudor stagione 4",
+      "type": "tv",
+      "platform": "Disney+",
+      "releaseDate": "2026-11-25",
+      "displayDate": "25 Novembre 2026",
+      "description": "Quarta stagione della serie.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Reasonable Doubt stagione 4",
+      "type": "tv",
+      "platform": "Disney+",
+      "releaseDate": "2026-11-25",
+      "displayDate": "25 Novembre 2026",
+      "description": "Quarta stagione della serie.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Il mio posto è qui",
       "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-26",
-      "displayDate": "26 Novembre 2026",
-      "description": "Film italiano.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/IpSuXa9O1yWq38g0bzhEmlXUX6.jpg"
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-11-25",
+      "displayDate": "25 Novembre 2026",
+      "description": "Un nuovo film.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/b6jL2S0SplnCwT35Po4ELPRJBSP.jpg"
     },
     {
-      "title": "La notte delle fragole",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-26",
-      "displayDate": "26 Novembre 2026",
-      "description": "Film italiano.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg"
-    },
-    {
-      "title": "Storie Parallele",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-26",
-      "displayDate": "26 Novembre 2026",
-      "description": "Film italiano.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg"
-    },
-    {
-      "title": "Quasimodo: L'anima di Parigi",
+      "title": "Quasimodo - L'anima di Parigi",
       "type": "movie",
       "platform": "Netflix",
       "releaseDate": "2026-11-27",
       "displayDate": "27 Novembre 2026",
-      "description": "Dramma storico ambientato nella Parigi del 1830, con Vincent Cassel nei panni di uno scalpellino deforme.",
+      "description": "Dramma storico con Vincent Cassel, ambientato nella Parigi del 1830.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ba1Gyh9ZnkSCoLMAFfpMonnsYbN.jpg"
     },
     {
@@ -403,7 +313,7 @@
       "platform": "Disney+",
       "releaseDate": "2026-11-27",
       "displayDate": "27 Novembre 2026",
-      "description": "Speciale animato natalizio.",
+      "description": "Speciale delle festività diretto da Shane Prigmore.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7XjvJPhmzoMSEETKwJzpIpBGAON.jpg"
     },
     {
@@ -412,44 +322,8 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-11-27",
       "displayDate": "27 Novembre 2026",
-      "description": "Coproduzione Sky e HBO con Sienna Miller e Dominic West su un divorzio di alto profilo.",
+      "description": "Coproduzione Sky e HBO ambientata nel mondo giudiziario londinese.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/AtCR5LMuvwepTi1kipKq878Rbuq.jpg"
-    },
-    {
-      "title": "You Can See Everything",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-27",
-      "displayDate": "27 Novembre 2026",
-      "description": "Film.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
-    },
-    {
-      "title": "Hexe - Il regno delle streghe",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-27",
-      "displayDate": "27 Novembre 2026",
-      "description": "Film.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/5VAYHj5c4XB3D5o9EP4QUuJbaAi.jpg"
-    },
-    {
-      "title": "La Furia",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-27",
-      "displayDate": "27 Novembre 2026",
-      "description": "Film.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jLmVm6O1Yz2cIKh9UqAYRGnN0C.jpg"
-    },
-    {
-      "title": "Ti presento i Fotter",
-      "type": "movie",
-      "platform": "Cinema in Italia",
-      "releaseDate": "2026-11-27",
-      "displayDate": "27 Novembre 2026",
-      "description": "Film.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg"
     },
     {
       "title": "Fulmine, una renna speciale",
@@ -457,7 +331,7 @@
       "platform": "Disney+",
       "releaseDate": "2026-11-28",
       "displayDate": "28 Novembre 2026",
-      "description": "Speciale animato natalizio.",
+      "description": "Un nuovo film.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/mdJruetfU43UKj1B3UgRdTJJSAn.jpg"
     },
     {
@@ -470,13 +344,13 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/96LdEzSi7yncjYkroo7gNCY5SKQ.jpg"
     },
     {
-      "title": "Imma Tataranni - Sostituto procuratore",
-      "type": "tv",
-      "platform": "Netflix",
-      "releaseDate": "2026-11-30",
-      "displayDate": "30 Novembre 2026",
-      "description": "Serie TV italiana su un sostituto procuratore.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/2vehPvmmOKBj343T8FT0pEgKO64.jpg"
+      "title": "2 Giugno 1946: Il primo voto delle donne",
+      "type": "movie",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-11-29",
+      "displayDate": "29 Novembre 2026",
+      "description": "Un nuovo film.",
+      "posterUrl": ""
     },
     {
       "title": "Trinity",
@@ -484,16 +358,16 @@
       "platform": "Netflix",
       "releaseDate": "2026-12-01",
       "displayDate": "1 Dicembre 2026",
-      "description": "Thriller politico di Jed Mercurio, con Richard Madden nei panni del Segretario della Difesa degli Stati Uniti.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/4V1DsqIwLmEKsgfzQayDF60eRYc.jpg"
+      "description": "Una nuova serie originale Netflix.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg"
     },
     {
-      "title": "L'Amica Geniale S1-2",
+      "title": "Sky Cinema Christmas",
       "type": "tv",
-      "platform": "Amazon Prime Video",
+      "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-12-01",
       "displayDate": "1 Dicembre 2026",
-      "description": "Stagioni 1 e 2 dell'acclamata serie italiana.",
+      "description": "Canale interamente dedicato allo spirito delle feste con oltre 60 titoli.",
       "posterUrl": ""
     },
     {
@@ -502,35 +376,71 @@
       "platform": "Netflix",
       "releaseDate": "2026-12-02",
       "displayDate": "2 Dicembre 2026",
-      "description": "Serie italiana con Luca Zingaretti, adattamento seriale della commedia nera spagnola 'El buen patrón'.",
+      "description": "Adattamento seriale del film spagnolo, con Luca Zingaretti nei primi episodi.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/jFegOdn5pjSP9eh4XalLSiPwenn.jpg"
     },
     {
-      "title": "Missione: salvare il Natale",
+      "title": "Missione: Salvare il Natale",
       "type": "movie",
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-12-02",
       "displayDate": "2 Dicembre 2026",
-      "description": "Commedia d'avventura natalizia con Arnold Schwarzenegger nei panni di Babbo Natale.",
+      "description": "Commedia d'azione natalizia con Arnold Schwarzenegger nei panni di Babbo Natale.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/q7nc1JaoQTVAalPHcjS0nYNkYKZ.jpg"
     },
     {
-      "title": "Bad Monkey S2",
+      "title": "Bad Monkey 2",
       "type": "tv",
       "platform": "Apple TV+",
       "releaseDate": "2026-12-02",
       "displayDate": "2 Dicembre 2026",
-      "description": "Seconda stagione della serie crime dark comedy con Vince Vaughn.",
+      "description": "Seconda stagione della commedia crime con Vince Vaughn.",
       "posterUrl": ""
     },
     {
-      "title": "Chicago Fire S?, Chicago Med S?, Chicago P.D. S?",
+      "title": "The History of Sound – Sulle note di un amore",
+      "type": "movie",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-02",
+      "displayDate": "2 Dicembre 2026",
+      "description": "Film su due giovani appassionati di musica che si innamorano.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/55of0Vy7m32hSRZKsCyyDjZn4AC.jpg"
+    },
+    {
+      "title": "Chicago Fire (Nuova stagione)",
       "type": "tv",
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-12-02",
       "displayDate": "2 Dicembre 2026",
-      "description": "Nuove stagioni delle serie 'One Chicago'.",
+      "description": "Nuova stagione della serie.",
       "posterUrl": ""
+    },
+    {
+      "title": "Chicago Med (Nuova stagione)",
+      "type": "tv",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-02",
+      "displayDate": "2 Dicembre 2026",
+      "description": "Nuova stagione della serie.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Chicago P.D. (Nuova stagione)",
+      "type": "tv",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-02",
+      "displayDate": "2 Dicembre 2026",
+      "description": "Nuova stagione della serie.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Buddy",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-02",
+      "displayDate": "2 Dicembre 2026",
+      "description": "Horror diretto da Casper Kelly.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
     },
     {
       "title": "Orgoglio e pregiudizio",
@@ -538,7 +448,7 @@
       "platform": "Netflix",
       "releaseDate": "2026-12-03",
       "displayDate": "3 Dicembre 2026",
-      "description": "Nuovo adattamento del classico romanzo di Jane Austen.",
+      "description": "Miniserie adattamento del celebre romanzo di Jane Austen.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7qWz6E1R692Gs64CGcA1XWz7OkL.jpg"
     },
     {
@@ -547,8 +457,80 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-12-03",
       "displayDate": "3 Dicembre 2026",
-      "description": "Finale in diretta del talent show musicale italiano.",
+      "description": "La grande e attesissima finale dello show Sky Original.",
       "posterUrl": ""
+    },
+    {
+      "title": "Succederà questa notte",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-03",
+      "displayDate": "3 Dicembre 2026",
+      "description": "Il nuovo film di Nanni Moretti, una storia sentimentale.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg"
+    },
+    {
+      "title": "Behemoth! – Una vita. Da ricomporre.",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-03",
+      "displayDate": "3 Dicembre 2026",
+      "description": "Commedia drammatica con Pedro Pascal e Olivia Wilde.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kexE91G0PoN3EnAfnHFTasiHnqR.jpg"
+    },
+    {
+      "title": "Un'altra notte violenta e silenziosa",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-03",
+      "displayDate": "3 Dicembre 2026",
+      "description": "Un'avventura a tinte action e comedy con David Harbour e Kristen Bell.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg"
+    },
+    {
+      "title": "Il re dei re – La più grande storia mai raccontata",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-03",
+      "displayDate": "3 Dicembre 2026",
+      "description": "Film d'animazione sulla vita di Gesù.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7DHrQ1Ad8ozibrc8kdboruclHey.jpg"
+    },
+    {
+      "title": "Club Kid",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-03",
+      "displayDate": "3 Dicembre 2026",
+      "description": "Opera prima di Jordan Firstman, presentata a Cannes.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
+    },
+    {
+      "title": "Novembre 1963 – L'assassinio di J.F. Kennedy",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-03",
+      "displayDate": "3 Dicembre 2026",
+      "description": "Thriller storico diretto da Roland Joffé con John Travolta.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2ijWA6uoodXUme0SdpVVU0xJoUz.jpg"
+    },
+    {
+      "title": "Ma come ti vesti?! Celebration",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-03",
+      "displayDate": "3 Dicembre 2026",
+      "description": "Appuntamento speciale con Enzo Miccio e Carla Gozzi che affrontano look da dimenticare.",
+      "posterUrl": ""
+    },
+    {
+      "title": "All The Love Our Hearts Carry",
+      "type": "tv",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-04",
+      "displayDate": "4 Dicembre 2026",
+      "description": "Una nuova serie originale Netflix.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jKfdaZm6UmciTygqkZwRXSVURUj.jpg"
     },
     {
       "title": "Quiz from God",
@@ -556,8 +538,17 @@
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-12-04",
       "displayDate": "4 Dicembre 2026",
-      "description": "Drama giapponese su un patologo forense.",
+      "description": "Una nuova serie.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/mN7xIOmTVWT39qiKgc4sv5acOu3.jpg"
+    },
+    {
+      "title": "The Devil's Hour 3",
+      "type": "tv",
+      "platform": "Amazon Prime Video",
+      "releaseDate": "2026-12-04",
+      "displayDate": "4 Dicembre 2026",
+      "description": "Terza stagione della serie thriller.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mFU6ZPAs6g8Y9Eld28GULJYt3rC.jpg"
     },
     {
       "title": "Diario di una Schiappa a Natale: Una vacanza da panico",
@@ -565,8 +556,17 @@
       "platform": "Disney+",
       "releaseDate": "2026-12-04",
       "displayDate": "4 Dicembre 2026",
-      "description": "Nuovo film d'animazione natalizio in cui la famiglia Heffley va in vacanza tropicale.",
+      "description": "Film d'animazione natalizio.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8ClQgRGDzK2KRuJPbIw9hXX6mk.jpg"
+    },
+    {
+      "title": "Percy Jackson e gli Dei dell'Olimpo 3 (Episodi 5 e 6)",
+      "type": "tv",
+      "platform": "Disney+",
+      "releaseDate": "2026-12-04",
+      "displayDate": "4 Dicembre 2026",
+      "description": "Continuano gli episodi della terza stagione, tratta da 'La maledizione del Titano'.",
+      "posterUrl": ""
     },
     {
       "title": "Fraggle Rock: un regalo per le feste",
@@ -574,8 +574,17 @@
       "platform": "Apple TV+",
       "releaseDate": "2026-12-04",
       "displayDate": "4 Dicembre 2026",
-      "description": "Speciale natalizio di Fraggle Rock.",
+      "description": "Speciale natalizio per famiglie.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/gVMSUDSF7DjhKnUJzg4qEIrCeKS.jpg"
+    },
+    {
+      "title": "I Roses",
+      "type": "movie",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-04",
+      "displayDate": "4 Dicembre 2026",
+      "description": "Commedia satirica diretta da Jay Roach.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/xVqJpA7CnYD9hVzeHby8oSm6fIF.jpg"
     },
     {
       "title": "Sacred Jewel",
@@ -583,7 +592,7 @@
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-12-05",
       "displayDate": "5 Dicembre 2026",
-      "description": "Drama storico coreano ambientato nel 1258, incentrato su una gemma leggendaria.",
+      "description": "Una nuova serie.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg"
     },
     {
@@ -592,44 +601,161 @@
       "platform": "Disney+",
       "releaseDate": "2026-12-05",
       "displayDate": "5 Dicembre 2026",
-      "description": "Dodici episodi della serie, con Luna che torna al Jam & Roller.",
+      "description": "La quarta stagione della serie argentina con Karol Sevilla.",
       "posterUrl": ""
     },
     {
-      "title": "Only Murders in London (Only Murders in the Building S6)",
+      "title": "Tommy & Tuppence",
+      "type": "tv",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-05",
+      "displayDate": "5 Dicembre 2026",
+      "description": "Miniserie, rilettura contemporanea della coppia di investigatori di Agatha Christie.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/yotuQ5vEjtLdT3YeYVpmsg8UD6k.jpg"
+    },
+    {
+      "title": "Detective Conan – L'angelo ribelle dell'autostrada",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-07",
+      "displayDate": "7 Dicembre 2026",
+      "description": "Film d'animazione giapponese.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/qMzhkivbO2zgUohZCBDND7vrCHP.jpg"
+    },
+    {
+      "title": "Only Murders in the Building 6 (Only Murders in London)",
       "type": "tv",
       "platform": "Disney+",
       "releaseDate": "2026-12-08",
       "displayDate": "8 Dicembre 2026",
-      "description": "Sesta stagione della serie mystery-comedy, con il trio che indaga su un omicidio a Londra.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/dGzOXiVFZRfIWCPE82bYqfEOxb1.jpg"
+      "description": "Charles, Oliver e Mabel si trasferiscono a Londra per indagare sull'omicidio di Cinda Canning.",
+      "posterUrl": ""
     },
     {
-      "title": "Maxton Hall S3",
+      "title": "ER: Sono finito al pronto soccorso",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-08",
+      "displayDate": "8 Dicembre 2026",
+      "description": "Nuova docuserie che racconta vere emergenze mediche attraverso filmati reali.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Japanizi Going, Going, Gong!",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-08",
+      "displayDate": "8 Dicembre 2026",
+      "description": "Il pubblico viene catapultato nel mondo folle dei game show giapponesi.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Maxton Hall - Il mondo tra di noi 3",
       "type": "tv",
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-12-09",
       "displayDate": "9 Dicembre 2026",
-      "description": "Terza e ultima stagione del drama romantico tedesco.",
+      "description": "La stagione finale della serie tedesca.",
       "posterUrl": ""
     },
     {
-      "title": "MasterChef Italia S16",
+      "title": "I Swear",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-09",
+      "displayDate": "9 Dicembre 2026",
+      "description": "Dramma britannico diretto da Kirk Jones.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg"
+    },
+    {
+      "title": "L'omicidio di JonBenét Ramsey",
+      "type": "movie",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-10",
+      "displayDate": "10 Dicembre 2026",
+      "description": "Un documentario true crime.",
+      "posterUrl": ""
+    },
+    {
+      "title": "MasterChef Italia (Nuova stagione)",
       "type": "tv",
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-12-10",
       "displayDate": "10 Dicembre 2026",
-      "description": "Nuova stagione del cooking show italiano con Bruno Barbieri, Antonino Cannavacciuolo e Giorgio Locatelli.",
+      "description": "Nuova stagione del celebre talent show culinario.",
       "posterUrl": ""
     },
     {
-      "title": "TIMBERLAKE",
+      "title": "Puella Magi Madoka Magica the Movie – Il Risveglio di Walpurgis",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-10",
+      "displayDate": "10 Dicembre 2026",
+      "description": "Film anime.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fvlFTJlLT6kGbl5bGSbNYRA2iYu.jpg"
+    },
+    {
+      "title": "Tutta la magia del Natale",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-10",
+      "displayDate": "10 Dicembre 2026",
+      "description": "Serie che racconta tradizioni e preparativi natalizi in giro per il mondo.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Percy Jackson e gli Dei dell'Olimpo 3 (Episodi finali)",
+      "type": "tv",
+      "platform": "Disney+",
+      "releaseDate": "2026-12-11",
+      "displayDate": "11 Dicembre 2026",
+      "description": "Gli ultimi due episodi della terza stagione.",
+      "posterUrl": ""
+    },
+    {
+      "title": "TIMBERLAKE (Episodi 1 e 2)",
       "type": "tv",
       "platform": "Apple TV+",
       "releaseDate": "2026-12-11",
       "displayDate": "11 Dicembre 2026",
-      "description": "Docuserie in quattro parti sulla vita e la carriera di Justin Timberlake.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg"
+      "description": "Docuserie in quattro episodi su Justin Timberlake.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Carmegheddon",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-11",
+      "displayDate": "11 Dicembre 2026",
+      "description": "Tornano i 'Carmegheddon' con un viaggio spericolato nei Balcani.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Uno Rosso",
+      "type": "movie",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-12",
+      "displayDate": "12 Dicembre 2026",
+      "description": "Commedia d'azione con Dwayne Johnson e Chris Evans.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nFrFdjAiSepToRqVAAxR757WvXq.jpg"
+    },
+    {
+      "title": "La febbre dell'oro: le miniere degli Hoffman",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-12",
+      "displayDate": "12 Dicembre 2026",
+      "description": "Todd torna in Alaska tra rischi e speranze di eredità.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pZCze9Ogmw726cjOrovortRbMiL.jpg"
+    },
+    {
+      "title": "Beast Games 3",
+      "type": "tv",
+      "platform": "Amazon Prime Video",
+      "releaseDate": "2026-12-13",
+      "displayDate": "13 Dicembre 2026",
+      "description": "La terza stagione del game show di MrBeast.",
+      "posterUrl": ""
     },
     {
       "title": "F1 - Il film",
@@ -637,17 +763,26 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-12-14",
       "displayDate": "14 Dicembre 2026",
-      "description": "Film sulla Formula 1.",
+      "description": "Un nuovo film.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/tGMs4Ji6CH33GIx5aHAXc0uhu3F.jpg"
     },
     {
-      "title": "Campioni",
-      "type": "movie",
+      "title": "Il Re della Giungla",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-14",
+      "displayDate": "14 Dicembre 2026",
+      "description": "Coyote Peterson ci conduce in un'avventura mozzafiato.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pvCMeh9KfsWfzfYiGr6m7uIHVA.jpg"
+    },
+    {
+      "title": "Sunshine Girls",
+      "type": "tv",
       "platform": "Netflix",
       "releaseDate": "2026-12-15",
       "displayDate": "15 Dicembre 2026",
-      "description": "Film italiano con Alessandro Gassmann nei panni di un allenatore di basket per una squadra di giovani neurodivergenti.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg"
+      "description": "Una nuova serie originale Netflix.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
     },
     {
       "title": "Tintoria Prime: Francesco Totti",
@@ -655,7 +790,16 @@
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-12-15",
       "displayDate": "15 Dicembre 2026",
-      "description": "Terzo episodio del podcast con Francesco Totti come ospite.",
+      "description": "Terza puntata del podcast con Francesco Totti come ospite.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Elisabetta – La regina del secolo",
+      "type": "movie",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-15",
+      "displayDate": "15 Dicembre 2026",
+      "description": "Documentario sulla vita di Elisabetta II.",
       "posterUrl": ""
     },
     {
@@ -664,26 +808,80 @@
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-12-15",
       "displayDate": "15 Dicembre 2026",
-      "description": "Serie storica su Harold del Wessex e Guglielmo di Normandia.",
+      "description": "Serie che racconta gli scontri tra Harold del Wessex e Guglielmo di Normandia.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8SW0c0tUFWjpWBz2UYr0U57a8kB.jpg"
     },
     {
-      "title": "Beast Games S3 – Campioni del Mondo",
+      "title": "XMas Turbo Week",
       "type": "tv",
-      "platform": "Amazon Prime Video",
-      "releaseDate": "2026-12-16",
-      "displayDate": "16 Dicembre 2026",
-      "description": "Terza stagione dello show di competizione di MrBeast, che si espande ai concorrenti internazionali.",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-15",
+      "displayDate": "15 Dicembre 2026",
+      "description": "Settimana speciale con nuove puntate di 'Affari a 4 ruote: World Tour'.",
       "posterUrl": ""
     },
     {
-      "title": "Ray Gunn",
+      "title": "Giulio Cesare – L'ombra del potere",
       "type": "movie",
+      "platform": "Sky (incl. NOW)",
+      "releaseDate": "2026-12-16",
+      "displayDate": "16 Dicembre 2026",
+      "description": "Documentario sull'ascesa di Giulio Cesare.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-16",
+      "displayDate": "16 Dicembre 2026",
+      "description": "Il ritorno dei supereroi vendicatori della Marvel.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg"
+    },
+    {
+      "title": "Dune: Parte Tre",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-16",
+      "displayDate": "16 Dicembre 2026",
+      "description": "Il capitolo conclusivo della trilogia fantascientifica di Denis Villeneuve.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg"
+    },
+    {
+      "title": "Open House: La casa più bella",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-16",
+      "displayDate": "16 Dicembre 2026",
+      "description": "Nuovi proprietari aprono le porte delle loro case per sottoporle al giudizio.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Una nuova terra",
+      "type": "tv",
       "platform": "Netflix",
-      "releaseDate": "2026-12-18",
-      "displayDate": "18 Dicembre 2026",
-      "description": "Film d'animazione di Brad Bird.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
+      "releaseDate": "2026-12-17",
+      "displayDate": "17 Dicembre 2026",
+      "description": "Una serie originale Netflix di 8 episodi.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/woKoBzADQDl6roxcCERAnGLgYf9.jpg"
+    },
+    {
+      "title": "Quiztopia",
+      "type": "tv",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-17",
+      "displayDate": "17 Dicembre 2026",
+      "description": "Una serie originale Netflix di 8 episodi.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg"
+    },
+    {
+      "title": "Call Me Bae 2",
+      "type": "tv",
+      "platform": "Amazon Prime Video",
+      "releaseDate": "2026-12-17",
+      "displayDate": "17 Dicembre 2026",
+      "description": "Seconda stagione della serie.",
+      "posterUrl": ""
     },
     {
       "title": "Il Ministero dell'Amore",
@@ -691,26 +889,35 @@
       "platform": "Amazon Prime Video",
       "releaseDate": "2026-12-18",
       "displayDate": "18 Dicembre 2026",
-      "description": "Commedia romantica italiana diretta da Giacomo Ciarrapico e Luca Vendruscolo, con Pif.",
+      "description": "Nuovo film Prime Original italiano con Pif.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/byBx5jNjb2SUn7a16wbbbwxcGIc.jpg"
     },
     {
-      "title": "Alessandro Borghese 4 Ristoranti",
+      "title": "TIMBERLAKE (Episodio 3)",
       "type": "tv",
-      "platform": "Sky (incl. NOW)",
-      "releaseDate": "2026-12-20",
-      "displayDate": "20 Dicembre 2026",
-      "description": "Nuovi episodi dello show di competizione culinaria italiano.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ysiBG6R8e1ahrVFAm95OrQ1wkVB.jpg"
+      "platform": "Apple TV+",
+      "releaseDate": "2026-12-18",
+      "displayDate": "18 Dicembre 2026",
+      "description": "Terzo episodio della docuserie su Justin Timberlake.",
+      "posterUrl": ""
     },
     {
-      "title": "Le nuove disavventure di Cliff Booth",
-      "type": "movie",
-      "platform": "Netflix",
-      "releaseDate": "2026-12-23",
-      "displayDate": "23 Dicembre 2026",
-      "description": "Brad Pitt riprende il suo ruolo di Cliff Booth, diretto da David Fincher.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg"
+      "title": "Bake Off Italia Celebrity Edition",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-18",
+      "displayDate": "18 Dicembre 2026",
+      "description": "Edizione speciale con celebrità.",
+      "posterUrl": ""
+    },
+    {
+      "title": "I Metamostri",
+      "type": "tv",
+      "platform": "Discovery+",
+      "releaseDate": "2026-12-22",
+      "displayDate": "22 Dicembre 2026",
+      "description": "Episodi speciali per educare e divertire.",
+      "posterUrl": ""
     },
     {
       "title": "Disney Twisted-Wonderland",
@@ -718,17 +925,44 @@
       "platform": "Disney+",
       "releaseDate": "2026-12-23",
       "displayDate": "23 Dicembre 2026",
-      "description": "Nuovo capitolo della serie.",
+      "description": "Debutto di un nuovo capitolo della serie.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1eH5gRexK9S8da8ZMTFHzQCfqC6.jpg"
     },
     {
-      "title": "Emily in Paris S6",
+      "title": "TIMBERLAKE (Episodio 4)",
+      "type": "tv",
+      "platform": "Apple TV+",
+      "releaseDate": "2026-12-23",
+      "displayDate": "23 Dicembre 2026",
+      "description": "Quarto e ultimo episodio della docuserie su Justin Timberlake.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Emily in Paris 6",
       "type": "tv",
       "platform": "Netflix",
       "releaseDate": "2026-12-24",
       "displayDate": "24 Dicembre 2026",
-      "description": "Sesta e ultima stagione della serie.",
+      "description": "Emily si trova di fronte a scelte decisive tra carriera, amore e la vita che si è costruita a Parigi.",
       "posterUrl": ""
+    },
+    {
+      "title": "Elsinore",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-24",
+      "displayDate": "24 Dicembre 2026",
+      "description": "Dramma diretto da Simon Stone, ispirato alla vita dell'attore Ian Charleson.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
+    },
+    {
+      "title": "Tantara",
+      "type": "tv",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-25",
+      "displayDate": "25 Dicembre 2026",
+      "description": "Terza parte della serie originale Netflix.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg"
     },
     {
       "title": "Michael",
@@ -740,13 +974,175 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/xUjMqG7GH6md8qX5e3MyLAzAYSZ.jpg"
     },
     {
+      "title": "Bentornati al Sud",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-25",
+      "displayDate": "25 Dicembre 2026",
+      "description": "Film che riunisce la coppia Claudio Bisio-Alessandro Siani.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9SLszcveyXSQZoaoX0XLhd0306R.jpg"
+    },
+    {
+      "title": "Jumanji – Open World",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-25",
+      "displayDate": "25 Dicembre 2026",
+      "description": "Un nuovo film.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg"
+    },
+    {
       "title": "Super Mario Galaxy - Il film",
       "type": "movie",
       "platform": "Sky (incl. NOW)",
       "releaseDate": "2026-12-26",
       "displayDate": "26 Dicembre 2026",
-      "description": "Film basato sul gioco Super Mario Galaxy.",
+      "description": "Un nuovo film.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/pxH7Hqg8dSROSunEQyUPLtTeEQy.jpg"
+    },
+    {
+      "title": "Omicidi a Åre: Stagione 2",
+      "type": "tv",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-27",
+      "displayDate": "27 Dicembre 2026",
+      "description": "Seconda stagione della serie thriller.",
+      "posterUrl": ""
+    },
+    {
+      "title": "La Venere elettrica",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2026-12-29",
+      "displayDate": "29 Dicembre 2026",
+      "description": "Commedia francese.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oEFYS5PhhD3m8htoNcxbycnUFX6.jpg"
+    },
+    {
+      "title": "Mutiny",
+      "type": "movie",
+      "platform": "Amazon Prime Video",
+      "releaseDate": "2026-12-30",
+      "displayDate": "30 Dicembre 2026",
+      "description": "Un nuovo film.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/o4MXnSWwOnA4kftJ3NwZTIw2PuY.jpg"
+    },
+    {
+      "title": "The Fix",
+      "type": "movie",
+      "platform": "Amazon Prime Video",
+      "releaseDate": "2026-12-31",
+      "displayDate": "31 Dicembre 2026",
+      "description": "Un nuovo film.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg"
+    },
+    {
+      "title": "The Debut",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-01",
+      "displayDate": "1 Gennaio 2027",
+      "description": "Un nuovo film distribuito da I Wonder Pictures.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/cLCM5GuwOigbMdLrapDriCht2Ye.jpg"
+    },
+    {
+      "title": "La stanza degli altri",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-01",
+      "displayDate": "1 Gennaio 2027",
+      "description": "Un nuovo film distribuito da OpenDDB.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Cambiare l'acqua ai fiori",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-05",
+      "displayDate": "5 Gennaio 2027",
+      "description": "Un nuovo film distribuito da Lucky Red.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/25eenKeAqHEMwwrvigDUfgnMqko.jpg"
+    },
+    {
+      "title": "Coward",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-05",
+      "displayDate": "5 Gennaio 2027",
+      "description": "Un nuovo film distribuito da Mubi.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/8EbGt4WhY5lGF5SlzUiQ94xt7sW.jpg"
+    },
+    {
+      "title": "Vietato ai minorati",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-06",
+      "displayDate": "6 Gennaio 2027",
+      "description": "Un nuovo film distribuito da PiperFilm.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Asterix e il Regno di Nubia",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-13",
+      "displayDate": "13 Gennaio 2027",
+      "description": "Un nuovo film distribuito da Plaion.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wYlslVIdHrXV83GXxYSUAGGbrw7.jpg"
+    },
+    {
+      "title": "La bola negra",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-14",
+      "displayDate": "14 Gennaio 2027",
+      "description": "Un nuovo film distribuito da Movies Inspired.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/t1azKLExwUxKj6v6m2L535evuRa.jpg"
+    },
+    {
+      "title": "Just an Illusion – La mia famiglia quasi perfetta",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-14",
+      "displayDate": "14 Gennaio 2027",
+      "description": "Un nuovo film distribuito da 01 Distribution.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Gintama the Movie 2026: Yoshiwara in fiamme",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-14",
+      "displayDate": "14 Gennaio 2027",
+      "description": "Un nuovo film distribuito da Dynamic Italia.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uHizn5Nf72ZjhkErqrbrSYtCg0J.jpg"
+    },
+    {
+      "title": "Lucio",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-18",
+      "displayDate": "18 Gennaio 2027",
+      "description": "Biopic su Lucio Dalla, evento speciale al cinema.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Only Murders in the Building 6 (Finale di stagione)",
+      "type": "tv",
+      "platform": "Disney+",
+      "releaseDate": "2027-01-26",
+      "displayDate": "26 Gennaio 2027",
+      "description": "Il finale della sesta stagione di Only Murders in London.",
+      "posterUrl": ""
+    },
+    {
+      "title": "Scherzetto",
+      "type": "movie",
+      "platform": "Cinema in Italia",
+      "releaseDate": "2027-01-28",
+      "displayDate": "28 Gennaio 2027",
+      "description": "Nuovo lungometraggio diretto da Mario Martone con Toni Servillo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/cfEh2dtTd8t8V0VQrtrvbm6aqrH.jpg"
     }
   ]
 }
